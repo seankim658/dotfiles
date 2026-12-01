@@ -155,6 +155,8 @@ Commit messages follow Conventional Commits 1.0.0.
 - **Scope.** <FILL: the allowed scopes>. Leave the scope out when a change spans several packages.
 - **Body.** Says what changed and why, not how. Wrap it at 72 characters. Leave it out when the summary says everything.
 - **Breaking changes.** Mark a change to <FILL: what users depend on> with `!` after the scope, such as `<FILL: sample breaking summary>`, and add a `BREAKING CHANGE:` footer saying what users must change.
+- **Always show the commit message** in chat beside its patch. I apply patches with `git apply`, review, then commit by hand, so the message in the patch file is not used.
+- **No instructions.** The body states facts about the change. Steps for the user, such as running `uv lock` or redoing dates on the server, go in chat, never in the message.
 `````
 
 Spec IDs bullet, only when IDs are allowed in commit messages.

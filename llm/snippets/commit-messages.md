@@ -29,3 +29,5 @@ Commit messages follow Conventional Commits 1.0.0.
 - **Scope.** The package without its `lamp-` prefix (`collector`, `storage`, `schemas`, and later `compact`, `gtfs`, `infer`, `publish`), or `deps`, `check` or `deploy` for repository-wide work. Leave the scope out when a change spans several packages.
 - **Body.** Says what changed and why, not how. Wrap it at 72 characters. Leave it out when the summary says everything.
 - **Breaking changes.** Mark a change to a published file's columns, a storage path or a command-line interface with `!` after the scope, such as `feat(publish)!: rename headway column`, and add a `BREAKING CHANGE:` footer saying what users must change.
+- **Always show the commit message** in chat beside its patch. I apply patches with `git apply`, review, then commit by hand, so the message in the patch file is not used.
+- **No instructions.** The body states facts about the change. Steps for the user, such as running `uv lock` or redoing dates on the server, go in chat, never in the message.
