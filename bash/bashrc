@@ -197,6 +197,21 @@ if [ -d "$HOME/.local/bin" ]; then
     add_to_path "$HOME/.local/bin"
 fi
 
+# Drop repeated PATH entries
+dedupe_path() {
+    local entry deduped=""
+    local -a entries
+    IFS=":" read -ra entries <<< "$PATH"
+    for entry in "${entries[@]}"; do
+        case ":$deduped:" in
+            *":$entry:"*) ;;
+            *) deduped="${deduped:+$deduped:}$entry" ;;
+        esac
+    done
+    export PATH="$deduped"
+}
+dedupe_path
+
 # --------------------------
 # Environment Variables
 # --------------------------
