@@ -1,0 +1,56 @@
+set nocompatible
+filetype plugin indent on
+syntax on
+set encoding=utf-8
+set hidden
+set number relativenumber
+set colorcolumn=150
+set expandtab shiftwidth=2 tabstop=2 softtabstop=2 autoindent
+set signcolumn=auto
+set mouse=a
+set incsearch hlsearch ignorecase smartcase
+set splitright splitbelow
+set backspace=indent,eol,start
+set laststatus=2
+
+set path+=**
+set wildmenu
+set wildmode=longest:full,full
+set wildignore+=*/node_modules/*,*/.git/*,*/__pycache__/*,*/venv/*,*/.venv/*
+let g:netrw_banner = 0
+let g:netrw_liststyle = 3
+set tags=./tags;,tags
+
+if executable('rg')
+  set grepprg=rg\ --vimgrep\ --smart-case
+  set grepformat=%f:%l:%c:%m
+endif
+
+set completeopt=menuone,noselect
+augroup omni_fallback
+  autocmd!
+  autocmd FileType * if &omnifunc ==# '' | setlocal omnifunc=syntaxcomplete#Complete | endif
+augroup END
+
+let mapleader = ' '
+inoremap jj <Esc>
+
+nnoremap <expr> j v:count ? 'j' : 'gj'
+nnoremap <expr> k v:count ? 'k' : 'gk'
+xnoremap <expr> j v:count ? 'j' : 'gj'
+xnoremap <expr> k v:count ? 'k' : 'gk'
+
+nnoremap <leader>j<CR> mzo<Esc>`z
+nnoremap <leader>k<CR> mzO<Esc>`z
+
+nnoremap <leader>wc mzviwo<Esc>~`z
+
+nnoremap <leader>w+ :resize +5<CR>
+nnoremap <leader>w- :resize -5<CR>
+nnoremap <leader>w> :vertical resize +5<CR>
+nnoremap <leader>w< :vertical resize -5<CR>
+nnoremap <leader>w= <C-w>=
+
+nnoremap <leader>e :Explore<CR>
+nnoremap <leader>ff :find<Space>
+nnoremap <leader>fb :buffer<Space>

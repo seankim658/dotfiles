@@ -13,9 +13,10 @@ set -euo pipefail
 ##  6) .gitconfig        -> git/gitconfig
 ##  7) .gitignore_global -> git/gitignore_global
 ##  8) .config/nvim      -> nvim/
-##  9) codeprompt-temps  -> ~/projects/personal/codeprompts/cli/src/templates/
-## 10) .codeprompt.toml  -> codeprompt/codeprompt.toml
-## 11) .repobundle.toml  -> repobundle/repobundle.toml
+##  9) .vimrc            -> vim/vimrc
+## 10) codeprompt-temps  -> ~/projects/personal/codeprompts/cli/src/templates/
+## 11) .codeprompt.toml  -> codeprompt/codeprompt.toml
+## 12) .repobundle.toml  -> repobundle/repobundle.toml
 ##
 ## MacOS Specific Symlinks
 ## 1) .aerospace.toml        -> mac/aerospace.toml
@@ -90,6 +91,8 @@ delim
 create_symlink "$DOTFILES_DIR/git/gitignore_global" "$HOME/.gitignore_global"
 delim
 create_symlink "$DOTFILES_DIR/nvim" "$HOME/.config/nvim"
+delim
+create_symlink "$DOTFILES_DIR/vim/vimrc" "$HOME/.vimrc"
 delim
 if [ -d "$HOME/projects/personal/codeprompts" ]; then
   create_symlink "$HOME/projects/personal/codeprompts/cli/src/templates" "$HOME/codeprompt-temps"
