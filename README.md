@@ -59,6 +59,23 @@ aerospace CLI client version: 0.22.2-Beta fe2dc612e3712514cf0a080643f9c7aa7eaaf6
 AeroSpace.app server version: 0.22.2-Beta fe2dc612e3712514cf0a080643f9c7aa7eaaf6fd
 ```
 
+Ghostty (Friday, 18-Dec-26 10:52:56AM EST):
+
+```
+Ghostty 1.4.0
+
+Version
+  - version: 1.4.0
+  - channel: stable
+Build Config
+  - Zig version   : 0.17.0
+  - build mode    : .fast
+  - app runtime   : .none
+  - font engine   : .coretext
+  - renderer      : renderer.generic.Renderer(renderer.Metal)
+  - libxev        : kqueue
+```
+
 ### Nvim
 
 Lenovo Ubuntu WSL ():
