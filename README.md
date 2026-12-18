@@ -44,19 +44,19 @@ Lenovo Ubuntu WSL ():
 git version 2.34.1
 ```
 
-MacOS (Monday, 14-Sep-26 01:25:48PM EST):
+MacOS (Friday, 18-Dec-26 08:25:10AM EST):
 
 ```
-git version 2.39.5 (Apple Git-154)
+git version 2.56.0
 ```
 
 ### MacOS Only
 
-Aerospace (Monday, 14-Sep-26 01:38:57PM EST):
+Aerospace (Friday, 18-Dec-26 08:24:46AM EST):
 
 ```
-aerospace CLI client version: 0.16.0-Beta d172dfd8a92f2d339f3d46a12a297e43e80768ca
-AeroSpace.app server version: 0.16.0-Beta d172dfd8a92f2d339f3d46a12a297e43e80768ca
+aerospace CLI client version: 0.22.2-Beta fe2dc612e3712514cf0a080643f9c7aa7eaaf6fd
+AeroSpace.app server version: 0.22.2-Beta fe2dc612e3712514cf0a080643f9c7aa7eaaf6fd
 ```
 
 ### Nvim
